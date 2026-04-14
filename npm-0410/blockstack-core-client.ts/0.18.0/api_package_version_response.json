@@ -1,0 +1,54 @@
+{
+    "name": "blockstack-core-client.ts",
+    "version": "0.18.0",
+    "author": {
+        "name": "vsund"
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "license": "MIT",
+    "scripts": {
+        "generate-json-interfaces": "cd ./src/responses/ && find ./ -name \"*.json\" -exec json2ts --style.useTabs --style.singleQuote --input {} --output {}.d.ts \\; && cd -",
+        "build": "yarn run clean && yarn run generate-json-interfaces && tsc && cp -r ./src/responses ./dist/responses",
+        "clean": "rm -rf ./dist/ && rm -r ./src/responses/*.d.ts"
+    },
+    "dependencies": {
+        "@types/node-fetch": "^1.6.8",
+        "json-schema-to-typescript": "^5.4.0",
+        "node-fetch": "^2.1.2",
+        "typescript": "^2.8.1"
+    },
+    "description": "## About This is a dead simple JavaScript / TypeScript implementation of the API endpoints of [Blockstack Core](https://github.com/blockstack/blockstack-core).",
+    "licenseText": "The MIT License (MIT)\n=====================\n\nCopyright \u00a9 2018 ntzwrk.org\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the \u201cSoftware\u201d), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n",
+    "_id": "blockstack-core-client.ts@0.18.0",
+    "dist": {
+        "shasum": "1c0a98e77c965534539ada5007aea5233670dbac",
+        "tarball": "https://registry.npmjs.org/blockstack-core-client.ts/-/blockstack-core-client.ts-0.18.0.tgz",
+        "fileCount": 82,
+        "unpackedSize": 50534,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJa1SgtCRA9TVsSAnZWagAAc/gP/2wiSkH2Dww7WMFKkoqe\nGtsI0hNOeWPXV+otRlA8+eBw5MqIcwCMSM9pw+M4nnq5jjeWmMKO0C4bGtqn\nP9h3k/MPwoy2aVlql9C13KP2hmxaO7h/YOsQclGTTgTR47uz/PCZ8b/0SX28\nzATv+HkUNsorzuF9RQ3QbyzGPWe1EDwRJelrvpxYC1qZ8ORbVImZWBQsQusH\nyo+gmRCWVNqTqdtiRWEx83aVbJJA2feM1nJcWVVbnj2sa8mCNbY4Ud+Zch3E\nQU9i7FV2Kf7ctsgIfWmGNpHLc0y9kgO6IvvpfKPyRu9CsHidpkJtfwbypssz\n2ISx8UzPSHsp7C5RrcAHzdYEtYAD5iPuMC2CA+WfHRp+mRbzv9Ohmp4Thbey\nW7Od6WdUo6tkb50IqztnmpeVvvgtibpe33ov8ayT68J5nLQtlMT1RL/ECLpC\nDdS0aHsIQabPxiY3tiyzkjvxwyWK1236ByzcDTkSWe/jpL6I1iMozRo94UiR\nACI0/auOQC1S2ZhEkJjZg8RWQoPctaVi2NG/53zsGrNFcCVEt8/8+yErbHsU\nli3ayLbPHBsR1TuTPDBPpGijuXVrVxCO6VSKyzxxTa28DDw2XkKzGDpkqq41\npz3p41C8z+r0ezqIIEwrl6qGow+bW/YqSrSi1QPKPVyw8hCN01x62B6fXimZ\nWz72\r\n=O0sd\r\n-----END PGP SIGNATURE-----\r\n",
+        "integrity": "sha512-XUD7DQZtVo0TkZ6bhPWOlQ5QF1Yz2n7+BWYc4tccOk6ahA/zC5KFJiiyRcYbIDEC/hu0JswYP1r3D+0MimshFg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGDsRSBpz1527TfqgxDnNJsh75a7dNRv4CVl9s+S3s3/AiBaIzQh0BbDTxjForRZK3hLvrmKCXK91PZS2oBGWowwkQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "vsund",
+            "email": "npm@vsund.de"
+        }
+    ],
+    "_npmUser": {
+        "name": "vsund",
+        "email": "npm@vsund.de"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/blockstack-core-client.ts_0.18.0_1523918893406_0.8718820106030503"
+    },
+    "_hasShrinkwrap": false
+}

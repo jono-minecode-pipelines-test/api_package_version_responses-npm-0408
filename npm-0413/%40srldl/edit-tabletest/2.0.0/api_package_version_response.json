@@ -1,0 +1,96 @@
+{
+    "_args": [
+        [
+            "@srldl/edit-tabletest@2.0.0",
+            "/home/siri/projects/npdc-ecotox"
+        ]
+    ],
+    "_from": "@srldl/edit-tabletest@2.0.0",
+    "_id": "@srldl/edit-tabletest@2.0.0",
+    "_inBundle": false,
+    "_integrity": "sha512-4N6LVcgjMGTuUbkoNJkwvG8RVCtWxGEHo8V1IqkU2lB+8l8/wxy6Z+Gpi4Pvek+kLLw6Y8OT267+2L1h2Ib1yw==",
+    "_location": "/@srldl/edit-tabletest",
+    "_phantomChildren": {},
+    "_requested": {
+        "type": "version",
+        "registry": true,
+        "raw": "@srldl/edit-tabletest@2.0.0",
+        "name": "@srldl/edit-tabletest",
+        "escapedName": "@srldl%2fedit-tabletest",
+        "scope": "@srldl",
+        "rawSpec": "2.0.0",
+        "saveSpec": null,
+        "fetchSpec": "2.0.0"
+    },
+    "_requiredBy": [
+        "/"
+    ],
+    "_resolved": "https://registry.npmjs.org/@srldl/edit-tabletest/-/edit-tabletest-2.0.0.tgz",
+    "_spec": "2.0.0",
+    "_where": "/home/siri/projects/npdc-ecotox",
+    "author": {
+        "name": "srldl"
+    },
+    "bugs": {
+        "url": "https://github.com/srldl/edit-tabletest/issues"
+    },
+    "description": "Make tables based on dataTable editable",
+    "homepage": "https://github.com/srldl/edit-tabletest#readme",
+    "keywords": [
+        "edit",
+        "dataTable",
+        "Excel",
+        "replacement"
+    ],
+    "license": "MIT",
+    "main": "./js/edit-table.js",
+    "name": "@srldl/edit-tabletest",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/srldl/edit-tabletest.git"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "version": "2.0.0",
+    "dependencies": {
+        "datatables.net": "^1.10.19",
+        "datatables.net-autofill": "^2.3.3",
+        "datatables.net-keytable": "^2.5.0",
+        "datatables.net-select": "^1.3.0"
+    },
+    "gitHead": "5fcab8d689d3e285a09d443da820dc864ae872e9",
+    "_nodeVersion": "9.11.2",
+    "_npmVersion": "6.7.0",
+    "_npmUser": {
+        "name": "srldl",
+        "email": "siri.uldal@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-WyKyjrcjF32Keym/FxKoxV4WLbxStkyW+C81+Fv5iuHVabkTu8zEeuk0lYCYL4GhNXgoEMz6upa0KPEvP1d6BQ==",
+        "shasum": "885c88281a18d14ef3aa4d79c443b8b0453dd38e",
+        "tarball": "https://registry.npmjs.org/@srldl/edit-tabletest/-/edit-tabletest-2.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 34200,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJc+g6UCRA9TVsSAnZWagAAxN0P/2bCU0/m1QtnFj+AaoV9\nCULhBSq9DSvM63enAGsK8QYZqgCPhvCWK+jEA2FXDHxqocmRMSASJtLARbHP\nNRsTQb2M/m+Tn+abnSTT4klAN75O1tVYHvc8V7Zwuo017ebFniFGkmD7fDEz\n25YXpjI2XHqrmOLeYh/d9rK+qSlfSZnww8AyAx1PdX7Wc9iTjd28KWp+iqKu\n8TwFG+gV0qFW5spfIy5LvhjgoaVTXDG1yaV9cZjBg8u5gedTvepufTuS+hLe\nowjZ9yUhI4VZp6IrcOfKw/euf/wxQ5eq/54ASavGyTH38T9Y3P1M0xsIgZn7\nqdLn8rU/vxTHpHNn+zGICytjEI8hTCsciZFuuco2PFoi/2uOWZ/QS30j8Q+U\nzJgHATJaMJ6ZXL0HOMjUK2SbY+kO7iVkHagPG6+hhEfbUaBzJIsP+T/sQvlT\n0T91tDCAYuMzjhRllLAi5N5mu39W7FTPoOS1+pPII3oeF7MfvvKt/Ce1WX9c\n2iCMyQ19jhfpvBk0poFJADjwsv6OTCuHPlssn3uA66QaQdmBMKirYERlnvR4\n870rJPzfu1xiuxmQlPdsi87Opv7lCB7lqcuaZ95skB55EvJZUraFGYCc/jsg\nloeSGow3IdT6XvXndjzXFu1LgWZxP+lsYBED51zOtJ6tcsvrbbIww4XVHAm2\njJDm\r\n=bVRv\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDmyzOTny9aIUh3iZW93t2fimP7BpCuicnJqFc9cHyA0QIgGFrZ8QxSr1XtggeHRt8L13oEzWBGb9ws9eeZ0qYGXS0="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "srldl",
+            "email": "siri.uldal@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/edit-tabletest_2.0.0_1559891603697_0.20868653091431644"
+    },
+    "_hasShrinkwrap": false,
+    "deprecated": "use package exceldb instead"
+}

@@ -1,0 +1,62 @@
+{
+    "name": "@srldl/edit-tabletest",
+    "version": "1.0.0",
+    "description": "Make tables based on dataTable editable",
+    "main": "./js/edit-table.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/srldl/edit-table.git"
+    },
+    "keywords": [
+        "edit",
+        "dataTable",
+        "Excel",
+        "replacement"
+    ],
+    "author": {
+        "name": "srldl"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/srldl/edit-table/issues"
+    },
+    "homepage": "https://github.com/srldl/edit-table#readme",
+    "gitHead": "0679afb018368c87ba16ba439c30c0267abd16d0",
+    "_id": "@srldl/edit-tabletest@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "9.11.2",
+    "_npmUser": {
+        "name": "srldl",
+        "email": "siri.uldal@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-4goAcsKPyW4qBcfs5cL81EX8Ak28MGvxwEVOO94sPast++hfbOgAzpOynlpaQcqGSapXyNVtwvXED7WLvD3Hbg==",
+        "shasum": "a0b38a1b815d462e7fdf1158f5d0d45353eb2f94",
+        "tarball": "https://registry.npmjs.org/@srldl/edit-tabletest/-/edit-tabletest-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 939,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcXXgmCRA9TVsSAnZWagAAOKYP/RMx0i47wG+f2FVvbL7z\nPV4a5k+AnroX6i+h0Y3PKsZM5i5EiHgmU6Fsqm0hC96dKXJYdjeaVaFzm7HS\nTT/qa2EZbQjBt2sNARbNCBdVStq3Sxg6L0etxWqaaXRF35Us8J2h5EaQyks4\njVTP5IUO6kXgg5JGfEDLlWsHvnRdNXoHNSDoDizN6sdZI+t1FElObP2CGbIq\npJJJOnzavoDxUel+MuTGKgtMbBoC8TCILKAOOJefA9eNxmz9+jqpJ01GJ3B/\n356B71uhodL4RlPGmZR+KAUMnDmvPEu8Iv6OG5DWKxiVHTTduTiGGT4mlFhp\nYkcdRq4+hKy3NwTZXAZyi1YcPxoEiQLAacsUcjV/b9R6LlsPwPxemfhrN1yE\nbUUFjJ78kzq+XnHc7Jc0hf7vX+hkH9ZyhOfTcmFND0e0vLQXTXcta+db5wTv\nkv/HeUZZy9NlXGS5RrkPd/0ScWLwjvZSfvKhYDxirEp4eJD7E1fBcTg3WdjT\n9LbT/J2jBkLAwazZPD6xFv5eBY6sP/+jtiombXfz9IeZ9QTzg4zhhVrDC4q9\nL3GQE8xKdAW2NYA26h9xWju8F6IyhN5cBJ22VdhtuNOOb55mMHxc4ZBf7N/b\n+bR5MaBwsab6U1jZU8PYLzcavKrZJ3vkvMmSAETVL0ZrDrlpiPA//kOfL6mM\nDPhE\r\n=VX46\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDivF2ZBidLzweVHIlPox+ziB2RUzB+1dm7qezpFMUVuAIhAN0v9uq0KT0L2Hpdtlknl/UjgPSM3cmjKBzUMRmczJ5L"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "srldl",
+            "email": "siri.uldal@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/edit-tabletest_1.0.0_1549629478310_0.1634807603285231"
+    },
+    "_hasShrinkwrap": false,
+    "deprecated": "use package exceldb instead"
+}
